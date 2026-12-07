@@ -1,28 +1,31 @@
 
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Muaz Ikhwanul Bin Mazeli @ Mazelan | Profil Rasmi, Pencapaian dan Cybersecurity</title>
+    <title>Muaz Ikhwanul Bin Mazeli @ Mazelan | Official Profile</title>
 
-    <meta name="description" content="Laman profil rasmi Muaz Ikhwanul Bin Mazeli @ Mazelan, peserta pertandingan CTF antarabangsa, penerima Programming Expert Award 2023 dan Cyber Sec Excellence 2023. Ketahui pengalaman, kemahiran, pendidikan dan rekod pencapaian dalam teknologi maklumat serta keselamatan siber.">
+    <meta name="description" content="Official profile of Muaz Ikhwanul Bin Mazeli @ Mazelan. Explore his background, education, programming achievements, cybersecurity competitions, Capture The Flag participation, technical skills and experience.">
 
     <meta name="author" content="Muaz Ikhwanul Bin Mazeli">
     <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#101827">
 
     <link rel="canonical" href="https://muazfrost.github.io/">
 
+    <!-- OPEN GRAPH -->
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Muaz Ikhwanul Bin Mazeli @ Mazelan">
-    <meta property="og:description" content="Profil profesional, pengalaman, kemahiran dan rekod pencapaian dalam programming, cybersecurity dan pertandingan CTF.">
+    <meta property="og:description" content="Information Technology, Programming, Cybersecurity and International CTF Competitions.">
     <meta property="og:url" content="https://muazfrost.github.io/">
     <meta property="og:site_name" content="Muaz Ikhwanul Bin Mazeli">
 
+    <!-- TWITTER / SOCIAL PREVIEW -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Muaz Ikhwanul Bin Mazeli @ Mazelan">
-    <meta name="twitter:description" content="Information Technology | Programming | Cybersecurity">
+    <meta name="twitter:description" content="Official professional profile, achievements and technology experience.">
 
     <!-- GOOGLE STRUCTURED DATA -->
     <script type="application/ld+json">
@@ -31,9 +34,9 @@
       "@type": "ProfilePage",
       "@id": "https://muazfrost.github.io/#profile",
       "url": "https://muazfrost.github.io/",
-      "name": "Muaz Ikhwanul Bin Mazeli @ Mazelan - Profil Rasmi",
-      "description": "Profil profesional dan rekod penglibatan Muaz Ikhwanul Bin Mazeli dalam teknologi maklumat, pengaturcaraan, pembangunan perisian dan keselamatan siber.",
-      "inLanguage": "ms",
+      "name": "Muaz Ikhwanul Bin Mazeli @ Mazelan - Official Profile",
+      "description": "Official profile of Muaz Ikhwanul Bin Mazeli, featuring his education, technical experience, programming achievements, cybersecurity competitions and Capture The Flag participation.",
+      "inLanguage": "en",
       "dateModified": "2026-12-07",
       "mainEntity": {
         "@type": "Person",
@@ -42,38 +45,50 @@
         "alternateName": [
           "Muaz Ikhwanul Bin Mazeli @ Mazelan",
           "Muaz Mazelan",
-          "MuazFrost"
+          "MuazFrost",
+          "muazikhwanul"
         ],
         "url": "https://muazfrost.github.io/",
-        "description": "Individu dalam bidang teknologi maklumat yang mempunyai minat dan penglibatan dalam pengaturcaraan, pembangunan perisian, keselamatan siber, rangkaian komputer dan pertandingan Capture The Flag.",
+        "description": "An Information Technology enthusiast involved in programming, cybersecurity, software development, computer networking and international Capture The Flag competitions.",
         "sameAs": [
           "https://github.com/MuazFrost",
           "https://www.instagram.com/muazikhwanul/"
         ],
         "knowsAbout": [
           "Information Technology",
+          "Cybersecurity",
           "Programming",
           "Python",
           "Linux",
-          "Cybersecurity",
-          "Capture The Flag",
-          "Computer Networking",
-          "Ethical Hacking",
           "Software Development",
           "Web Development",
+          "Computer Networking",
+          "Network Security",
           "Database Management",
           "Security Monitoring",
-          "Network Security"
+          "Capture The Flag",
+          "Ethical Hacking"
         ],
         "hasOccupation": {
           "@type": "Occupation",
-          "name": "Information Technology and Cybersecurity"
+          "name": "Information Technology"
         },
+        "alumniOf": [
+          {
+            "@type": "EducationalOrganization",
+            "name": "Kolej Komuniti Jelebu"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "Politeknik Mersing Johor"
+          }
+        ],
         "award": [
           "Programming Expert Award 2023",
           "Cyber Sec Excellence 2023",
           "CTF Cyber International 2024 - Second Place",
-          "ASEAN-Japan Cyber Sea Game 2026 - Third Place"
+          "ASEAN-Japan Cyber Sea Game 2026 - Third Place",
+          "Regional Codex Hackathon Malaysia - Third Place"
         ]
       }
     }
@@ -81,132 +96,183 @@
 
     <style>
         * {
+            margin: 0;
+            padding: 0;
             box-sizing: border-box;
         }
 
         html {
             scroll-behavior: smooth;
+            scroll-padding-top: 85px;
         }
 
         body {
-            margin: 0;
-            font-family: Arial, sans-serif;
+            font-family: Arial, Helvetica, sans-serif;
             background: #f4f6fb;
-            color: #202124;
+            color: #202938;
             line-height: 1.7;
         }
 
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* HEADER */
+
         header {
-            background: linear-gradient(135deg, #111827, #172554);
+            background: linear-gradient(135deg, #101827, #172554);
             color: white;
-            padding: 75px 20px;
             text-align: center;
+            padding: 85px 20px 75px;
+        }
+
+        .header-label {
+            display: inline-block;
+            color: #93c5fd;
+            border: 1px solid #334b76;
+            padding: 6px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
         }
 
         header h1 {
-            font-size: 32px;
-            margin: 0 0 12px;
-            letter-spacing: 0.5px;
+            font-size: 34px;
+            letter-spacing: 1px;
+            line-height: 1.4;
+            margin-bottom: 15px;
         }
 
-        header p {
+        header .subtitle {
             color: #cbd5e1;
-            margin: 5px 0;
+            font-size: 16px;
         }
 
-        .subtitle {
-            font-size: 17px;
-        }
-
-        .tagline {
-            font-size: 14px;
+        header .tagline {
             color: #93c5fd;
+            font-size: 14px;
             margin-top: 15px;
         }
 
+        /* NAVIGATION */
+
         nav {
-            background: #ffffff;
-            padding: 14px 15px;
-            text-align: center;
+            background: white;
             border-bottom: 1px solid #e5e7eb;
             position: sticky;
             top: 0;
-            z-index: 10;
+            z-index: 100;
+            padding: 15px 10px;
+            text-align: center;
         }
 
         nav a {
-            color: #1e293b;
-            text-decoration: none;
-            font-size: 14px;
+            color: #334155;
+            font-size: 13px;
             font-weight: bold;
             margin: 0 10px;
+            transition: color 0.2s;
         }
 
         nav a:hover {
             color: #2563eb;
         }
 
+        /* MAIN */
+
         main {
-            max-width: 950px;
-            margin: 35px auto;
+            max-width: 1000px;
+            margin: 40px auto;
             padding: 0 20px;
         }
 
         section {
             background: white;
-            padding: 28px;
-            margin-bottom: 24px;
-            border-radius: 13px;
+            padding: 30px;
+            margin-bottom: 25px;
             border: 1px solid #e5e7eb;
-            box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(15, 23, 42, 0.035);
         }
 
-        h2 {
+        section h2 {
             color: #172554;
             font-size: 23px;
-            border-bottom: 2px solid #e5e7eb;
+            margin-bottom: 22px;
             padding-bottom: 12px;
-            margin-top: 0;
+            border-bottom: 2px solid #e5e7eb;
         }
 
-        h3 {
-            font-size: 18px;
+        section h3 {
             color: #1d4ed8;
-            margin-top: 24px;
+            font-size: 17px;
+            margin-bottom: 8px;
         }
 
-        p, li {
+        p {
             font-size: 15px;
+            margin-bottom: 14px;
         }
 
-        li {
-            margin-bottom: 9px;
-        }
+        /* INTRODUCTION */
 
-        a {
-            color: #2563eb;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .profile-intro {
+        .intro {
             font-size: 16px;
+            line-height: 1.9;
         }
+
+        .profile-highlight {
+            background: #eff6ff;
+            border-left: 4px solid #2563eb;
+            padding: 18px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .profile-highlight p {
+            margin: 0;
+            color: #1e3a8a;
+        }
+
+        /* SOCIAL LINKS */
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            background: #eff6ff;
+            color: #1d4ed8;
+            padding: 11px 18px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .social-links a:hover {
+            background: #dbeafe;
+            transform: translateY(-2px);
+        }
+
+        /* ACHIEVEMENTS */
 
         .achievement {
-            padding: 18px;
-            margin: 16px 0;
             background: #f8fafc;
             border-left: 4px solid #2563eb;
-            border-radius: 7px;
+            padding: 20px;
+            margin: 16px 0;
+            border-radius: 8px;
         }
 
         .achievement h3 {
-            margin-top: 0;
-            margin-bottom: 6px;
+            margin-bottom: 7px;
         }
 
         .achievement p {
@@ -215,116 +281,154 @@
 
         .position {
             display: inline-block;
-            font-size: 13px;
-            font-weight: bold;
-            color: #1e40af;
             background: #dbeafe;
-            padding: 4px 10px;
-            border-radius: 20px;
-            margin-top: 5px;
+            color: #1e40af;
+            padding: 4px 11px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+            margin: 5px 0 10px;
         }
 
+        /* EXPERIENCE */
+
         .experience-item {
-            padding: 12px 15px;
-            margin: 10px 0;
+            padding: 15px 18px;
+            margin: 12px 0;
             background: #f8fafc;
-            border-radius: 7px;
+            border-radius: 8px;
             border-left: 3px solid #64748b;
         }
 
         .experience-item strong {
             color: #1e293b;
+            font-size: 15px;
         }
+
+        .experience-item p {
+            margin: 5px 0 0;
+            color: #64748b;
+        }
+
+        /* EDUCATION */
+
+        .education-item {
+            padding: 14px 18px;
+            margin: 12px 0;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+
+        .education-item strong {
+            color: #1e293b;
+        }
+
+        /* SKILLS */
 
         .skills {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
-            padding: 0;
             list-style: none;
+            margin: 15px 0 25px;
         }
 
         .skills li {
             background: #eff6ff;
             color: #1e40af;
-            padding: 8px 14px;
+            padding: 9px 15px;
             border-radius: 7px;
-            font-weight: bold;
-            margin: 0;
-        }
-
-        .social-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 18px;
-        }
-
-        .social-links a {
-            display: inline-block;
-            background: #eff6ff;
-            padding: 10px 15px;
-            border-radius: 7px;
+            font-size: 14px;
             font-weight: bold;
         }
+
+        /* COMPETITIONS */
+
+        .competition-list {
+            padding-left: 22px;
+        }
+
+        .competition-list li {
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        /* NOTE */
 
         .note {
-            font-size: 13px;
-            color: #64748b;
             background: #f8fafc;
-            padding: 12px;
-            border-radius: 7px;
+            color: #64748b;
+            border-radius: 8px;
+            padding: 15px;
+            font-size: 13px;
+            margin-top: 20px;
         }
 
+        /* FOOTER */
+
         footer {
-            background: #111827;
+            background: #101827;
             color: #cbd5e1;
             text-align: center;
-            padding: 30px 20px;
-            margin-top: 45px;
+            padding: 35px 20px;
+            margin-top: 50px;
+        }
+
+        footer h3 {
+            color: white;
+            margin-bottom: 10px;
         }
 
         footer p {
-            margin: 6px 0;
+            font-size: 13px;
+            margin: 7px 0;
         }
 
         footer a {
             color: #93c5fd;
         }
 
-        @media (max-width: 600px) {
+        /* MOBILE */
+
+        @media (max-width: 650px) {
             header {
-                padding: 55px 18px;
+                padding: 65px 18px;
             }
 
             header h1 {
-                font-size: 24px;
+                font-size: 25px;
             }
 
-            .subtitle {
-                font-size: 15px;
+            header .subtitle {
+                font-size: 14px;
             }
 
             nav {
                 position: static;
-                line-height: 2.2;
+                line-height: 2.5;
             }
 
             nav a {
-                margin: 0 6px;
                 font-size: 12px;
-            }
-
-            section {
-                padding: 20px;
-            }
-
-            h2 {
-                font-size: 20px;
+                margin: 0 6px;
             }
 
             main {
-                margin-top: 20px;
+                margin: 22px auto;
+                padding: 0 13px;
+            }
+
+            section {
+                padding: 21px;
+                margin-bottom: 18px;
+            }
+
+            section h2 {
+                font-size: 20px;
+            }
+
+            .achievement {
+                padding: 16px;
             }
         }
     </style>
@@ -332,275 +436,346 @@
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+    <span class="header-label">OFFICIAL PERSONAL PROFILE</span>
+
     <h1>MUAZ IKHWANUL BIN MAZELI @ MAZELAN</h1>
-    <p class="subtitle">Information Technology | Programming | Cybersecurity</p>
+
+    <p class="subtitle">
+        Information Technology | Programming | Cybersecurity
+    </p>
+
     <p class="tagline">
-        CTF Competitor | Software Development | Technology Enthusiast
+        International CTF Competitor | Software Development | Technology Enthusiast
     </p>
 </header>
 
-<nav aria-label="Main Navigation">
-    <a href="#profile">Profil</a>
-    <a href="#achievements">Pencapaian</a>
-    <a href="#competitions">Pertandingan</a>
-    <a href="#experience">Pengalaman</a>
-    <a href="#education">Pendidikan</a>
-    <a href="#skills">Kemahiran</a>
-    <a href="#contact">Hubungi</a>
+<!-- NAVIGATION -->
+
+<nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#competitions">Competitions</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
 </nav>
 
 <main>
 
-<section id="profile">
-    <h2>Profil Peribadi</h2>
+<!-- ABOUT -->
 
-    <p class="profile-intro">
-        Muaz Ikhwanul bin Mazeli @ Mazelan merupakan individu
-        dalam bidang Teknologi Maklumat yang mempunyai minat
-        mendalam terhadap pengaturcaraan, keselamatan siber,
-        rangkaian komputer dan pembangunan teknologi digital.
+<section id="about">
+    <h2>About Muaz</h2>
+
+    <p class="intro">
+        Muaz Ikhwanul Bin Mazeli @ Mazelan is an Information
+        Technology enthusiast with interests in programming,
+        cybersecurity, computer networking and digital technology.
     </p>
 
     <p>
-        Beliau mula meneroka dunia teknologi melalui pembelajaran
-        dan pembangunan kemahiran dalam bidang sistem komputer,
-        pembangunan pangkalan data serta pengurusan data.
-        Pengalaman tersebut mendorong minat beliau untuk
-        mendalami pengaturcaraan dan keselamatan siber.
+        His technology journey began through learning and exploring
+        computer systems, database development and data management.
+        These experiences developed his interest in programming
+        and cybersecurity.
     </p>
 
     <p>
-        Beliau turut melibatkan diri dalam pelbagai pertandingan
-        teknikal, cabaran pengaturcaraan, Capture The Flag (CTF)
-        dan aktiviti berkaitan teknologi di peringkat kebangsaan
-        serta antarabangsa.
+        He is involved in technical competitions, programming
+        challenges, Capture The Flag (CTF) events and technology
+        activities at national and international levels.
     </p>
 
     <p>
-        Melalui pengalaman tersebut, beliau terus membangunkan
-        kemahiran teknikal, pemikiran analitikal, penyelesaian
-        masalah dan pengetahuan dalam bidang teknologi.
+        Through continuous learning and technical experiences,
+        he aims to strengthen his analytical thinking,
+        problem-solving abilities and technical knowledge.
     </p>
+
+    <div class="profile-highlight">
+        <p>
+            <strong>Professional Focus:</strong>
+            Cybersecurity, Programming, Software Development,
+            Computer Networking and Information Technology.
+        </p>
+    </div>
 
     <div class="social-links">
-        <a href="https://github.com/MuazFrost" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/MuazFrost"
+           target="_blank"
+           rel="noopener noreferrer">
             GitHub Profile
         </a>
 
-        <a href="https://www.instagram.com/muazikhwanul/" target="_blank" rel="noopener noreferrer">
-            Instagram
+        <a href="https://www.instagram.com/muazikhwanul/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Instagram Profile
         </a>
     </div>
 </section>
 
+<!-- ACHIEVEMENTS -->
+
 <section id="achievements">
-    <h2>Rekod Pencapaian Utama</h2>
+    <h2>Major Achievements</h2>
 
     <div class="achievement">
-        <h3>1. Programming Expert Award 2023</h3>
+        <h3>Programming Expert Award</h3>
         <span class="position">Award Recipient · 2023</span>
         <p>
-            Menerima pengiktirafan Programming Expert Award
-            pada tahun 2023 berkaitan kemahiran pengaturcaraan,
-            pemikiran logik dan penyelesaian masalah.
+            Received the Programming Expert Award in 2023,
+            recognising programming knowledge, logical thinking
+            and problem-solving skills.
         </p>
     </div>
 
     <div class="achievement">
-        <h3>2. Cyber Sec Excellence 2023</h3>
+        <h3>Cyber Sec Excellence</h3>
         <span class="position">Winner · 2023</span>
         <p>
-            Memperoleh pengiktirafan sebagai pemenang Cyber
-            Sec Excellence 2023 dalam bidang keselamatan siber.
+            Recognised as a winner in Cyber Sec Excellence 2023
+            for achievement in the field of cybersecurity.
         </p>
     </div>
 
     <div class="achievement">
-        <h3>3. CTF Cyber International 2024</h3>
+        <h3>CTF Cyber International 2024</h3>
         <span class="position">2nd Place · 2024</span>
         <p>
-            Memperoleh kedudukan kedua dalam pertandingan
-            CTF Cyber International 2024.
+            Achieved second place in CTF Cyber International 2024.
         </p>
     </div>
 
     <div class="achievement">
-        <h3>4. International Capture The Flag (CTF)</h3>
+        <h3>International Capture The Flag (CTF)</h3>
         <span class="position">8th Place · Year to be confirmed</span>
         <p>
-            Rekod asal profil menyatakan kedudukan kelapan
-            dalam pertandingan International Capture The Flag.
-            Tahun dan nama rasmi pertandingan perlu disahkan.
+            Recorded an eighth-place position in an international
+            Capture The Flag competition. The official competition
+            name and year require confirmation.
         </p>
     </div>
 
     <div class="achievement">
-        <h3>5. ASEAN-Japan Cyber Sea Game 2026</h3>
+        <h3>ASEAN-Japan Cyber Sea Game 2026</h3>
         <span class="position">3rd Place · 2026</span>
         <p>
-            Memperoleh tempat ketiga dalam ASEAN-Japan
-            Cyber Sea Game 2026.
+            Achieved third place in the ASEAN-Japan Cyber Sea Game 2026.
         </p>
     </div>
 
     <div class="achievement">
-        <h3>6. Pertandingan Pengaturcaraan Kebangsaan (PPKomp 2025)</h3>
-        <p>
-            Mewakili institusi dalam Pertandingan Pengaturcaraan
-            Kebangsaan (PPKomp 2025) dengan rekod berikut:
-        </p>
-        <ul>
-            <li>Skor: 57.5 mata</li>
-            <li>Masa penyelesaian: 02:16:28</li>
-        </ul>
-    </div>
-
-    <div class="achievement">
-        <h3>7. Regional Codex Hackathon Malaysia</h3>
+        <h3>Regional Codex Hackathon Malaysia</h3>
         <span class="position">3rd Place · Year to be confirmed</span>
         <p>
-            Memperoleh tempat ketiga dalam Regional Codex
-            Hackathon Malaysia, melibatkan pembangunan
-            teknologi, pengaturcaraan dan penyelesaian masalah.
+            Achieved third place in the Regional Codex Hackathon
+            Malaysia, involving technology development,
+            programming and problem-solving.
         </p>
+    </div>
+
+    <div class="achievement">
+        <h3>National Programming Competition (PPKomp 2025)</h3>
+        <span class="position">Competition Participant · 2025</span>
+        <p>
+            Represented his institution in the National Programming
+            Competition (PPKomp 2025).
+        </p>
+        <ul class="competition-list">
+            <li>Score: 57.5 points</li>
+            <li>Completion time: 02:16:28</li>
+        </ul>
     </div>
 </section>
 
+<!-- COMPETITIONS -->
+
 <section id="competitions">
-    <h2>Penglibatan Pertandingan dan Cabaran Teknologi</h2>
+    <h2>Competition Participation</h2>
 
     <p>
-        Selain pencapaian utama, beliau turut menyertai
-        pertandingan dan cabaran berkaitan keselamatan siber,
-        pengaturcaraan serta teknologi.
+        Participation in cybersecurity, Capture The Flag,
+        programming and technology competitions.
     </p>
 
-    <h3>Cybersecurity dan Capture The Flag</h3>
+    <h3>Cybersecurity and Capture The Flag</h3>
 
-    <div class="achievement">
-        <h3>Battle of Hacker APU ASEAN Online 2023</h3>
-        <span class="position">13th Place · 2023</span>
-    </div>
+    <ul class="competition-list">
+        <li>
+            <strong>Battle of Hacker APU ASEAN Online 2023</strong>
+            — 13th Place
+        </li>
 
-    <div class="achievement">
-        <h3>International Hack</h3>
-        <span class="position">12th Place · Year to be confirmed</span>
-    </div>
+        <li>
+            <strong>International Hack</strong>
+            — 12th Place
+        </li>
 
-    <div class="achievement">
-        <h3>United States Cyber Games</h3>
-        <span class="position">6th Place · Year to be confirmed</span>
-    </div>
+        <li>
+            <strong>CTF Cyber International 2024</strong>
+            — 2nd Place
+        </li>
 
-    <div class="achievement">
-        <h3>Network King of the Hill</h3>
-        <span class="position">4th Place · Year to be confirmed</span>
-    </div>
+        <li>
+            <strong>Cyber Sea Game 2025</strong>
+            — Participation
+        </li>
 
-    <div class="achievement">
-        <h3>Sekai CTF 2026</h3>
-        <span class="position">13th Place · 2026</span>
-    </div>
+        <li>
+            <strong>United States Cyber Games</strong>
+            — 6th Place
+        </li>
 
-    <div class="achievement">
-        <h3>Cyber Sea Game 2025</h3>
-        <span class="position">Participation · 2025</span>
-    </div>
+        <li>
+            <strong>Network King of the Hill</strong>
+            — 4th Place
+        </li>
 
-    <div class="achievement">
-        <h3>NetAcad Raiders ASEAN</h3>
-        <span class="position">Participation · Year to be confirmed</span>
-    </div>
+        <li>
+            <strong>Sekai CTF 2026</strong>
+            — 13th Place
+        </li>
 
-    <div class="achievement">
-        <h3>National Cybersecurity Summit 2026</h3>
-        <span class="position">Participation · 2026</span>
-    </div>
+        <li>
+            <strong>National Cybersecurity Summit 2026</strong>
+            — Participation
+        </li>
 
-    <div class="achievement">
-        <h3>International CTF Championship 2026</h3>
-        <span class="position">Participation · 2026</span>
-    </div>
+        <li>
+            <strong>International CTF Championship 2026</strong>
+            — Participation
+        </li>
 
-    <h3>Programming dan Pembangunan Teknologi</h3>
+        <li>
+            <strong>NetAcad Raiders ASEAN</strong>
+            — Participation
+        </li>
 
-    <ul>
+        <li>
+            <strong>ASEAN-Japan Cyber Sea Game 2026</strong>
+            — 3rd Place
+        </li>
+    </ul>
+
+    <h3>Programming and Technology</h3>
+
+    <ul class="competition-list">
         <li>Programming Expert Award 2023</li>
-        <li>Pertandingan Pengaturcaraan Kebangsaan (PPKomp 2025)</li>
+        <li>National Programming Competition (PPKomp 2025)</li>
         <li>Regional Codex Hackathon Malaysia</li>
     </ul>
 
     <p class="note">
-        Rekod pertandingan di atas disusun berdasarkan maklumat
-        profil dan poster yang diberikan. Kedudukan yang
-        dinyatakan tidak semestinya mewakili keputusan rasmi
-        penganjur sehingga bukti berkaitan disertakan.
+        Competition records are presented based on the profile
+        materials and information provided. Unspecified years
+        and positions are not assumed. Official organiser
+        announcements and certificates can be added as references.
     </p>
 </section>
 
+<!-- EXPERIENCE -->
+
 <section id="experience">
-    <h2>Pengalaman dan Bidang Profesional</h2>
+    <h2>Technical Experience</h2>
 
     <p>
-        Bidang pengalaman dan pendedahan teknikal yang
-        disenaraikan dalam profil profesional:
+        Areas of technical experience and professional interests
+        include:
     </p>
 
     <div class="experience-item">
         <strong>Web Developer</strong>
-        <p>Pembangunan dan penyelenggaraan laman web.</p>
+        <p>
+            Website development, interface design and web technologies.
+        </p>
     </div>
 
     <div class="experience-item">
         <strong>Database Analyst</strong>
-        <p>Analisis, pengurusan dan pemprosesan pangkalan data.</p>
+        <p>
+            Database analysis, data organisation and data management.
+        </p>
     </div>
 
     <div class="experience-item">
         <strong>Security Monitoring</strong>
-        <p>Pemantauan keselamatan dan aktiviti sistem.</p>
+        <p>
+            Security monitoring and observation of system activities.
+        </p>
     </div>
 
     <div class="experience-item">
         <strong>IT Support</strong>
-        <p>Sokongan teknikal dan penyelesaian masalah teknologi maklumat.</p>
+        <p>
+            Technical support, troubleshooting and IT problem-solving.
+        </p>
     </div>
 
     <div class="experience-item">
         <strong>Network Security</strong>
-        <p>Pengetahuan berkaitan keselamatan rangkaian komputer.</p>
+        <p>
+            Computer networking and network security knowledge.
+        </p>
     </div>
 </section>
 
-<section id="education">
-    <h2>Pendidikan</h2>
+<!-- EDUCATION -->
 
-    <ul>
-        <li>SK Paka 3</li>
-        <li>SMK Seri Paka</li>
-        <li>SMK Yam Tuan Radin</li>
-        <li>Kolej Komuniti Jelebu</li>
-        <li>Politeknik Mersing Johor</li>
-    </ul>
+<section id="education">
+    <h2>Education Background</h2>
+
+    <div class="education-item">
+        <strong>SK Paka 3</strong>
+    </div>
+
+    <div class="education-item">
+        <strong>SMK Seri Paka</strong>
+    </div>
+
+    <div class="education-item">
+        <strong>SMK Yam Tuan Radin</strong>
+    </div>
+
+    <div class="education-item">
+        <strong>Kolej Komuniti Jelebu</strong>
+    </div>
+
+    <div class="education-item">
+        <strong>Politeknik Mersing Johor</strong>
+        <p>Information Technology / Digital Technology</p>
+    </div>
 </section>
 
-<section id="skills">
-    <h2>Kemahiran dan Bidang Pengetahuan</h2>
+<!-- SKILLS -->
 
-    <h3>Technical Skills</h3>
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <h3>Programming and Development</h3>
 
     <ul class="skills">
         <li>Python</li>
-        <li>Linux</li>
         <li>HTML</li>
         <li>CSS</li>
-        <li>Networking</li>
-        <li>Cybersecurity</li>
-        <li>Programming</li>
         <li>Web Development</li>
-        <li>Database</li>
+        <li>Software Development</li>
+        <li>Database Management</li>
+    </ul>
+
+    <h3>Cybersecurity and Infrastructure</h3>
+
+    <ul class="skills">
+        <li>Cybersecurity</li>
+        <li>Linux</li>
+        <li>Computer Networking</li>
+        <li>Network Security</li>
         <li>Security Monitoring</li>
+        <li>Capture The Flag</li>
     </ul>
 
     <h3>Professional Skills</h3>
@@ -614,43 +789,49 @@
     </ul>
 </section>
 
-<section>
-    <h2>Matlamat dan Perkembangan Profesional</h2>
+<!-- PROFESSIONAL GOALS -->
+
+<section id="goals">
+    <h2>Professional Goals</h2>
 
     <p>
-        Muaz Ikhwanul bin Mazeli @ Mazelan terus berusaha
-        mengembangkan pengetahuan dan kemahiran dalam bidang
-        teknologi maklumat melalui pembelajaran, penyertaan
-        pertandingan serta pengalaman teknikal.
+        Muaz continues to develop his knowledge and technical
+        abilities through learning, competition participation
+        and practical technology experiences.
     </p>
 
     <p>
-        Beliau berminat untuk memperluas pengalaman dalam
-        keselamatan siber, pembangunan perisian, rangkaian
-        komputer dan teknologi digital.
+        His interests include cybersecurity, software development,
+        computer networking and digital technologies.
     </p>
 
     <p>
-        Matlamat beliau adalah untuk terus meningkatkan
-        keupayaan profesional dan menyumbang kepada
-        perkembangan teknologi serta keselamatan digital.
+        His long-term goal is to strengthen his professional
+        capabilities and contribute to technology development
+        and digital security.
     </p>
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
-    <h2>Profil dan Pautan Rasmi</h2>
+    <h2>Official Online Profiles</h2>
 
     <p>
-        Ikuti perkembangan dan aktiviti berkaitan teknologi
-        melalui platform berikut:
+        Explore the following platforms for professional,
+        technical and personal updates.
     </p>
 
     <div class="social-links">
-        <a href="https://github.com/MuazFrost" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/MuazFrost"
+           target="_blank"
+           rel="noopener noreferrer">
             GitHub
         </a>
 
-        <a href="https://www.instagram.com/muazikhwanul/" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/muazikhwanul/"
+           target="_blank"
+           rel="noopener noreferrer">
             Instagram
         </a>
     </div>
@@ -658,18 +839,31 @@
 
 </main>
 
-<footer>
-    <p><strong>Muaz Ikhwanul Bin Mazeli @ Mazelan</strong></p>
+<!-- FOOTER -->
 
-    <p>Information Technology | Programming | Cybersecurity</p>
+<footer>
+    <h3>MUAZ IKHWANUL BIN MAZELI @ MAZELAN</h3>
 
     <p>
-        <a href="https://github.com/MuazFrost">GitHub Profile</a>
+        Information Technology | Programming | Cybersecurity
+    </p>
+
+    <p>
+        <a href="https://github.com/MuazFrost">GitHub</a>
         |
         <a href="https://www.instagram.com/muazikhwanul/">Instagram</a>
     </p>
 
-    <p>© 2026 Muaz Ikhwanul Bin Mazeli @ Mazelan</p>
+    <p>
+        Official Website:
+        <a href="https://muazfrost.github.io/">
+            muazfrost.github.io
+        </a>
+    </p>
+
+    <p>
+        © 2026 Muaz Ikhwanul Bin Mazeli @ Mazelan
+    </p>
 </footer>
 
 </body>
